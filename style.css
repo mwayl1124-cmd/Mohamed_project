@@ -1,0 +1,195 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    padding: 5px;
+    
+    
+}
+.text{
+    font-size: 40px;
+    color: burlywood;
+}
+
+   
+.parent{
+    background-image: url(./pexels-emrecan-2079438.jpg); 
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.parent img{
+width: 100%;
+}
+.total{
+    background-color: bisque;
+    padding: 10px;
+    font-size: 15px;
+    border: 5px cornsilk solid;
+    color: burlywood;
+}
+
+
+
+.sec1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background-color: rgb(249, 249, 206);
+}
+.sec1 img{
+    width: 370px;
+}
+.text2{
+width: 300px;
+}
+.sec2b{
+    color: blueviolet;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+}
+.sec2{
+display: flex;
+justify-content: space-around;
+align-items: center;
+padding: 30px;
+}
+.card1{
+    width: 200p;
+    margin: 10px;
+    text-align: center;
+}
+.card2{
+    width: 200p;
+     margin: 10px;
+     text-align: center;
+}
+.card3{
+    width: 200p;
+     margin: 10px;
+     text-align: center;
+}
+.card4{
+    width: 200p;
+     margin: 10px;
+     
+}
+.sec2 img {
+    width:100%;
+}
+.card1 h3{
+    font-size: 40px;
+}
+.card2 h3{
+    font-size: 40px;
+}
+.card3 h3{
+    font-size: 40px;
+}
+.total2{
+    color: black;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+}
+.card4 h3{
+    font-size: 40px;
+}
+
+.sec4{
+    background-color: blanchedalmond;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px 100px;
+}
+
+.text5{
+    background-color: rgb(147, 91, 8);
+    font-size: 20px;
+    border-radius: 15px;
+    padding: 5px;
+}
+.text6{
+    font-size: 37px;
+    padding: 15px;
+}
+.sec4 img{
+    width: 350px;
+    padding: 15px;
+    border-radius:20px ;
+}
+.sec5{
+    font-size: 30px;
+    text-align: center;
+    padding: 20px;
+}
+.parent10{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+.cake1{
+
+ font-size: 14px;   
+}
+.cake2{
+    font-size: 14px;
+}
+.cake3{
+    font-size: 14px;
+}
+.cake1 img{
+    width: 300px;
+}
+.cake2 img{
+    width: 300px;
+
+}
+.cake3 img{
+    width: 300px;
+}
+
+
+video{
+    width: 100%;
+}
+
+.V-parent{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+.v{
+    font-size: 40px;
+    text-align: center;
+    padding: 10px;
+    background-color: blanchedalmond;
+}
+.v1{
+    width: 400px;
+}
+.v2{
+    width: 400px;
+}
+.v3{
+    width: 400px;
+}
+.street{
+    background-color: bisque;
+    text-align: center;
+    padding: 15px;
+}
